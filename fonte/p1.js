@@ -1,0 +1,38 @@
+const $=i=>document.getElementById(i), T3=THREE, V=(x=0,y=0,z=0)=>new T3.Vector3(x,y,z), cor=h=>new T3.Color(h);
+let ren;try{ren=new T3.WebGLRenderer({canvas:$('c'),powerPreference:'high-performance'})}catch(e){$('txt').textContent='Este navegador não conseguiu abrir o 3D. Tente em outro, com a aceleração de vídeo ligada.';$('ir').textContent='Sem 3D por aqui';throw e}
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches, TAU=Math.PI*2;
+let sem=7;const rnd=()=>{sem=(sem*16807)%2147483647;return sem/2147483647}, R=(a,b)=>a+rnd()*(b-a), pick=a=>a[rnd()*a.length|0];
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)), mix=(a,b,t)=>a+(b-a)*t, sua=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)}, amorte=(d,k)=>1-Math.exp(-d*k);
+const ha=(x,y)=>{let n=Math.imul(x|0,374761393)+Math.imul(y|0,668265263);n=Math.imul(n^(n>>>13),1274126177);return((n^(n>>>16))>>>0)/4294967295};
+const no=(x,y)=>{const i=Math.floor(x),j=Math.floor(y);let u=x-i,v=y-j;u=u*u*(3-2*u);v=v*v*(3-2*v);return mix(mix(ha(i,j),ha(i+1,j),u),mix(ha(i,j+1),ha(i+1,j+1),u),v)};
+const fb=(x,y,o=4)=>{let s=0,a=.5;for(let i=0;i<o;i++){s+=a*no(x,y);x=x*2.03+17;y=y*2.03+31;a*=.5}return s};
+function tex(w,h,f,srgb=true){const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d',{willReadFrequently:true}),w,h);const t=new T3.CanvasTexture(c);t.wrapS=t.wrapT=T3.RepeatWrapping;if(srgb)t.colorSpace=T3.SRGBColorSpace;t.anisotropy=8;return t}
+const pixels=(n,f,srgb)=>tex(n,n,g=>{const d=g.createImageData(n,n);for(let y=0;y<n;y++)for(let x=0;x<n;x++){const c=f(x/n,y/n),k=(y*n+x)*4;d.data[k]=c[0];d.data[k+1]=c[1];d.data[k+2]=c[2];d.data[k+3]=c[3]??255}g.putImageData(d,0,0)},srgb);
+const fbt=(u,v,n,o=4)=>{let s=0,a=.5;for(let k=0;k<o;k++){const x=u*n,y=v*n,i=Math.floor(x),j=Math.floor(y);let p=x-i,q=y-j;p=p*p*(3-2*p);q=q*q*(3-2*q);const H=(a,b)=>ha(((a%n)+n)%n+k*91,((b%n)+n)%n+k*57);s+=a*mix(mix(H(i,j),H(i+1,j),p),mix(H(i,j+1),H(i+1,j+1),p),q);n*=2;a*=.5}return s}; // ruído que emenda
+/*CEU*/
+let nm=0;
+const ESTG=`{vec3 q=diffuseColor.rgb,nE=normalize(cross(dFdx(vWP),dFdy(vWP)));float up=nE.y;
+float den=step(abs(vWP.x),4.74)*step(abs(vWP.z),3.74)*step(vWP.y,2.76)+step(-1.5,vWP.x)*step(vWP.x,4.1)*step(3.5,vWP.z)*step(vWP.z,5.66)*step(vWP.y,2.5),ab=(1.-min(1.,den))*step(-40.,vWP.z);
+float vd=(q.g-max(q.r,q.b))/max(q.g,.01),g=smoothstep(-.03,.14,vd)*smoothstep(.93,.80,q.b/max(q.g,.01))*ab*(1.-.75*step(abs(vWP.x),5.5)*step(abs(vWP.z),6.1)*step(2.5,vWP.y)),lm=dot(q,vec3(.3,.6,.1)),m1=nP(vWP.xz*.33+3.),m2=nP(vWP.xz*1.7+vWP.y),ch=smoothstep(.35,.10,vWP.y);
+vec3 fo=mix(vec3(1.75,.72,.18),vec3(1.65,.42,.20),smoothstep(.35,.65,m1));fo=mix(fo,vec3(1.50,1.02,.26),smoothstep(.55,.8,m2));q=mix(q,mix(fo,vec3(1.30,.92,.44),ch*.75)*lm,g*uOut*mix(.95,.62,ch));
+q=mix(q,q*vec3(1.17,.94,.68),uOut*ab*ch*smoothstep(-.12,.02,vd));q=mix(q,q*vec3(.90,1.20,.84),g*uPrim);q=mix(q,q*vec3(1.30,1.10,.66),g*uVer);
+float ba=smoothstep(1.02,1.22,q.r/max(q.g,.01))*ch,s=ab*uNeve*smoothstep(.28,.62,up)*smoothstep(-.10,.16,uNeve*1.10-nP(vWP.xz*1.15)*.62-nP(vWP.xz*4.7)*.22-ba*.78-(1.-up)*.35);
+diffuseColor.rgb=mix(mix(q,vec3(lm)*vec3(.95,.97,1.05),uNeve*.38*ab),mix(vec3(.38,.42,.51),vec3(.56,.61,.70),smoothstep(.25,.7,nP(vWP.xz*.55+9.)*.7+m2*.3)),clamp(s,0.,1.)*.95);}`;
+// material facetado: cor por vértice, luz do fogo dentro de casa e sumiço pontilhado (telhado e paredes da frente)
+function mat(o={},vs='',fs='',vp='',fp=''){const some=o.some,est=o.est;o={...o};delete o.some;delete o.est;const m=new T3.MeshStandardMaterial({roughness:.9,flatShading:true,vertexColors:true,...o}),id='m'+nm++;
+  m.onBeforeCompile=s=>{Object.assign(s.uniforms,U,m.userData.u||{});if(some)s.uniforms.uSome=some;
+    s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vWP,vLP;uniform float uT;'+vp).replace('#include <begin_vertex>','#include <begin_vertex>\nvLP=position;'+vs).replace('#include <project_vertex>','#include <project_vertex>\nvWP=(vec4(mvPosition.xyz,0.)*viewMatrix).xyz+cameraPosition;');
+    s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\nvarying vec3 vWP,vLP;'+GA+PINC+(est?'uniform float uNeve,uOut,uPrim,uVer;':'')+(some?'uniform float uSome;':'')+fp).replace('#include <color_fragment>','#include <color_fragment>\n'+(some?'{vec2 q=mod(floor(gl_FragCoord.xy),4.);float b=mod(q.x*5.+q.y*7.+q.x*q.y*3.,16.)/16.+.03;if(b<uSome*1.03)discard;}':'')+'diffuseColor.rgb*=pinc(vLP);'+(est?ESTG:'')+fs).replace('#include <opaque_fragment>','{float iT=dentro(vWP);vec3 fD=vWP-vec3(-3.1,.8,0.);outgoingLight+=diffuseColor.rgb*vec3(1.,.62,.34)*iT*uFogo*(.07+.38*exp(-length(fD)*.55));}\n#include <opaque_fragment>')};
+  m.customProgramCacheKey=()=>id;return m}
+// ---- geometria ----
+const ID=new T3.Matrix4(), M4=(x=0,y=0,z=0,sx=1,sy=sx,sz=sx,rx=0,ry=0,rz=0)=>new T3.Matrix4().compose(V(x,y,z),new T3.Quaternion().setFromEuler(new T3.Euler(rx,ry,rz)),V(sx,sy,sz));
+function junta(l){const P=[],N=[],C=[],W=[];for(const [g0,c,m] of l){const g=g0.index?g0.toNonIndexed():g0.clone();if(m)g.applyMatrix4(m);const p=g.attributes.position,n=g.attributes.normal,u=g.attributes.uv,k=g.attributes.color,q=typeof c==='function'?c:c?cor(c):null;for(let i=0;i<p.count;i++){P.push(p.getX(i),p.getY(i),p.getZ(i));N.push(n.getX(i),n.getY(i),n.getZ(i));W.push(u?u.getX(i):0,u?u.getY(i):0);const e=typeof q==='function'?q(p.getX(i),p.getY(i),p.getZ(i)):q||(k?{r:k.getX(i),g:k.getY(i),b:k.getZ(i)}:{r:1,g:1,b:1});C.push(e.r,e.g,e.b)}}
+  const g=new T3.BufferGeometry(),A=(n,a,s)=>g.setAttribute(n,new T3.Float32BufferAttribute(a,s));A('position',P,3);A('normal',N,3);A('color',C,3);A('uv',W,2);return g}
+const cr=(a,b,c,d,t)=>.5*(2*b+(c-a)*t+(2*a-5*b+4*c-d)*t*t+(3*b-a-3*c+d)*t*t*t);
+function loft(p,n=30,s=16,quad=1){const P=[],W=[],I=[];for(let i=0;i<=n;i++){const f=i/n*(p.length-1),k=Math.min(f|0,p.length-2),t=f-k,q=[0,1,2,3].map(c=>cr(p[Math.max(k-1,0)][c],p[k][c],p[k+1][c],p[Math.min(k+2,p.length-1)][c],t));for(let j=0;j<=s;j++){const a=j/s*TAU,ca=Math.cos(a),sa=Math.sin(a),e=v=>Math.sign(v)*Math.abs(v)**quad;P.push(e(ca)*Math.max(q[2],.0005),q[1]+e(sa)*Math.max(q[3],.0005),q[0]);W.push(j/s,i/n)}}
+  for(let i=0;i<n;i++)for(let j=0;j<s;j++){const a=i*(s+1)+j;I.push(a,a+1,a+s+1,a+1,a+s+2,a+s+1)}
+  const g=new T3.BufferGeometry();g.setAttribute('position',new T3.Float32BufferAttribute(P,3));g.setAttribute('uv',new T3.Float32BufferAttribute(W,2));g.setIndex(I);g.computeVertexNormals();return g} // anéis [z, centro y, raio x, raio y], z crescente
+function folha(f,nu=8,nv=8){const P=[],W=[],I=[];for(let i=0;i<=nu;i++)for(let j=0;j<=nv;j++){P.push(...f(i/nu,j/nv));W.push(i/nu,j/nv)}for(let i=0;i<nu;i++)for(let j=0;j<nv;j++){const a=i*(nv+1)+j;I.push(a,a+1,a+nv+1,a+1,a+nv+2,a+nv+1)}const g=new T3.BufferGeometry();g.setAttribute('position',new T3.Float32BufferAttribute(P,3));g.setAttribute('uv',new T3.Float32BufferAttribute(W,2));g.setIndex(I);g.computeVertexNormals();return g}
+const barb=(...p)=>{const s=new T3.Shape();p.forEach((q,i)=>i?s.lineTo(...q):s.moveTo(...q));return new T3.ShapeGeometry(s)};
+const bola=(r=1,a=20,b=14)=>new T3.SphereGeometry(r,a,b), cil=(a,b,h,s=10,o=false,hs=1)=>new T3.CylinderGeometry(a,b,h,s,hs,o);
+function amassa(g,f){const p=g.attributes.position,v=V();for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);f(v);p.setXYZ(i,v.x,v.y,v.z)}g.computeVertexNormals();return g}
