@@ -123,6 +123,16 @@ Atender gente deixa alguma coisa em você e na casa (`p44.js`). A barra fica no 
 - **Você**: banho de folha na tina ao lado do poço, na banheira ou no lago.
 - **A casa**: defumar do fundo para a porta, varrer para fora, sal grosso nos cantos, arruda atrás da porta e patuás costurados à mão, que engolem o peso e um dia arrebentam.
 
+## Demanda, quebranto e o bicho doente
+
+Existe outra pessoa que trabalha na serra, e ela não gostou da sua casa (`p45.js`). O jogo nunca avisa que é demanda: só aparecem sinais, um por manhã, cada vez mais fortes. A vela não para acesa, a proteção gasta sozinha, um canteiro seca da raiz para cima, quem ajuda racha, e no fim o bicho não levanta.
+
+- **Ler**: pergunte à chama ou ao azeite na água, e decida se é cansaço, olho ou coisa mandada. Ninguém confirma.
+- **Achar**: onde o som do quintal some, a terra foi mexida. O bicho também fareja.
+- **Resolver**: desmanchar, mandar de volta (com preço) ou chamar quem fez para conversar.
+- **O bicho**: chá, pano morno, reza e uma noite ao lado. Ele nunca morre.
+- **Quebranto**: três galhos de arruda, em cruz. Dá para cortar, devolver ou perdoar.
+
 ## Menu e bolsa
 
 O menu (P ou Esc) tem abas, como o grimório: Hoje, Bolsa, Lugares, Visual e Ajustes. A bolsa (tecla I) guarda cada erva num bolso costurado e os vidros de tintura no elástico. Tocar numa delas mostra para que serve.

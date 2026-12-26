@@ -25,7 +25,7 @@ const naHora=f=>f==='benza'||f==='defuma'||f==='simpatia';
 const luM=()=>luaBoa('min')?1:0, ervOp=(l,s0)=>()=>[...l.filter(k=>inv[k]>0).map(k=>[k,ervI(k),ERV[k].n,ERV[k].t.split('. ')[0]+'.']),['0',med([['M11 12h18v20q-9 4-18 0z','#d8cfb8'],['M11 12q9-4 18 0q-9 4-18 0z','#f0ead8']]),s0[0],s0[1]]];
 const tiraE=k=>{if(k!=='0')inv[k]--;return k!=='0'};
 // o que fica pronto vai para a mão da pessoa, com a mesma conta dos outros trabalhos
-function prontoN(D,pt,ob,ti,tx){pt=cl(Math.round(pt),1,9);if(Q.ent.porte>diaN)pt=Math.max(pt,5);if(Q.ins){pt=Math.max(1,pt-Q.ins);ob='Sua mão não estava firme: a casa anda sem proteção.'}{const w=pesoE();if(w){pt=Math.max(1,pt-w);ob='Seu corpo está pesado, e um pouco da força ficou presa em você.'}}if(Q.clara>0)Q.clara--;if(visita?.D===D&&visita.seg)pt=Math.min(9,pt+1);conf(4);feito={pt,obs:ob||'Tudo no lugar: folha, gesto e palavra.'};if(ac)sino([60,64,67,72]);convL(ti,D.n+'.',tx,[]);salva()}
+function prontoN(D,pt,ob,ti,tx){pt=cl(Math.round(pt),1,9);if(Q.ent.porte>diaN)pt=Math.max(pt,5);if(Q.ins){pt=Math.max(1,pt-Q.ins);ob='Sua mão não estava firme: a casa anda sem proteção.'}{const w=pesoT();if(w){pt=Math.max(1,pt-w);ob=tpE()}}if(Q.clara>0)Q.clara--;if(visita?.D===D&&visita.seg)pt=Math.min(9,pt+1);conf(4);feito={pt,obs:ob||'Tudo no lugar: folha, gesto e palavra.'};if(ac)sino([60,64,67,72]);convL(ti,D.n+'.',tx,[]);salva()}
 const VAPO=(c,n=1)=>{for(let i=0;i<n;i++)magia(c,pick_(['#b8b0a4','#9a948c','#cfc8ba']),1,.35)};
 const NTER={
  defuma(D){const m=visita.P.p.clone(),b=V(m.x-.95,FL,m.z+.45);let h='0',dr='',tu,a=0;const pos=()=>tu.position.set(m.x+Math.cos(a)*.72,FL+.62+.10*Math.sin(a*2),m.z+Math.sin(a)*.72);
