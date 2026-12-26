@@ -152,6 +152,29 @@ Perto do começo da trilha tem uma placa. De tempos em tempos chega um recado de
 
 O jogo não diz na hora se deu certo. A notícia chega depois, ou não chega.
 
+## A avó, o dom e as noites raras
+
+- **O retrato da avó**, na estante, guarda três coisas: o **dom** com que você nasceu (benzedeira, erveira, vidente ou médium, escolhido uma vez), as **rezas** e a sua fama na vila.
+- **O sonho muda com você.** Carregada, o quintal enche de gente parada. Leve, você flutua. Depois de ajudar alguém, ele vem até a cerca. Em cada sonho a avó ensina uma das sete rezas da família.
+- **Noites raras:** no eclipse dá para desfazer uma coisa, e o preço é uma lembrança. Na noite de raio, dá para prender um na garrafa. Na chuva de estrelas, junte três e peça.
+- **O bicho cresce com o carinho** (um por dia): primeiro avisa do perigo, depois traz erva, e por fim dorme em cima do que pesa em você.
+
+## A feira, o parto e o portão
+
+- **A feira da lua cheia** só abre na noite cheia, pela placa. Paga-se com erva, ou com lembrança: um menino compra as que você não usa mais, e revende. Tem fogueira com história.
+- **Uma criança chegando:** a parteira não pode ir, e chamam você. Desatar os nós, abrir o que fecha, respirar junto, amarrar o fio vermelho e dar o nome.
+- **Bicho no portão:** um cavalo que empacou, uma vaca que secou, um cachorro que espera o dono. Mão no pescoço, três cruzes com o ramo.
+- **Um embrulho na soleira:** levar com sal e pá, queimar ou abrir. Cada um cobra de um jeito.
+- **O portão:** no começo pintam uma palavra nele. Você decide a resposta. Com o tempo, a vila passa a guardar o portão para você.
+
+## As sete noites
+
+Depois de umas demandas, Zenaide prega um papel na porta: sete noites, uma coisa por noite. Riscar a soleira, acordar o poço, não responder às vozes, esquentar o fogo que esfriou, encarar o seu próprio vulto, amarrar os seus com linha vermelha e abrir o portão. Em cada noite você escolhe entre firmeza, cuidado e troco, e ela percebe. São quatro finais, e cada um deixa uma coisa no quintal e muda os dias seguintes. Pular uma noite não perde nada, só pesa.
+
+## Guardar a casa
+
+Em Ajustes, "Continuar em outro aparelho" copia um código ou guarda a casa em um arquivo de texto. O jogo não manda nada para a internet.
+
 ## Menu e bolsa
 
 O menu (P ou Esc) tem abas, como o grimório: Hoje, Bolsa, Lugares, Visual e Ajustes. A bolsa (tecla I) guarda cada erva num bolso costurado e os vidros de tintura no elástico. Tocar numa delas mostra para que serve.
