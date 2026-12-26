@@ -63,7 +63,7 @@ function leF(tp){const cera=tp==='cera',c=V(OT.x+.05,OT.y,OT.z+.12),fi=Math.rand
   {k:'s',n:3,t:'Espere',d:'Segure o dedo ou o botão. Não espie.',a:'Esperar',f:()=>{},fim:'Pode olhar.'},
   {...ver,ini:()=>{topo();const x=G.userData.x;x.rotation.set(0,0,0);x.position.y=0;mf.ate(1);pl(.13,.175,mat({vertexColors:false,color:'#d8cfbc'}));pl(.136,.17,new T3.MeshStandardMaterial({map:mf.t,transparent:true,roughness:.8}))}}])}
 let S_=null;
-function fimO(t,x){pq.L=null;pq.fz=[t,x];if(ac)sino([60,64,69]);magia(OT.clone().add(V(0,.35,.1)),'#d8b070',26,.5);uiQ();salva()}
+function fimO(t,x){conf(2);pq.L=null;pq.fz=[t,x];if(ac)sino([60,64,69]);magia(OT.clone().add(V(0,.35,.1)),'#d8b070',26,.5);uiQ();salva()}
 function abreOfi(){QC.ofi=[V(OT.x,0,OT.z),1.10,emPe()?3.5:2.7,.56,.10];eu.p.set(OT.x-1.35,0,OT.z+.85);abreQ('ofi',{});eu.yc=-Math.PI+1.0}
 fimP.ofi=()=>mostraO();
 QA.ofi=k=>{const [a,j]=k.split(':');pq.fz=null;pq.qd=null;({vela:fazVela,gar:fazGar,ole:poeOleo,coa:()=>coaOleo(+j),cera:()=>leF('cera'),bor:()=>leF('borra'),volta:()=>{pasF2();uiQ()}})[a]()};

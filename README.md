@@ -9,7 +9,7 @@ Você é uma bruxa num chalé em uma ilhota. As pessoas batem na porta com um pe
 - Clique onde quer ir, ou use WASD (Shift corre)
 - Roda do mouse aproxima, arrastar gira um pouco a câmera
 - X troca entre o visual limpo e o pixelado
-- F interage, G abre o grimório, C chama o familiar, V muda a distância da câmera, P abre o menu
+- F interage, G abre o grimório, C chama o familiar, V muda a distância da câmera, K abre o calendário, L espera, J chama o ajudante, Esc abre o menu
 - No celular: toque onde quer ir ou arraste para andar, dois dedos aproximam
 
 ## O preparo
@@ -57,6 +57,57 @@ Os desenhos das cartas, as frases das leituras e os versos dos nós foram feitos
 - **Roda do ano:** oito sabás, uma noite cada. O quintal se enfeita e há um rito feito à mão, só daquela noite, que deixa uma lembrança para o altar.
 - **Mesa dos mortos:** à noite, ao lado da poltrona, com retrato, vela e a comida preferida. A comida certa faz a visita ficar e ensinar.
 
+## Arrumar a casa e o quintal
+
+Botão "Arrumar a casa" (tecla B). O tempo segue devagar enquanto você arruma.
+
+- **Mudar de lugar:** cama, poltrona, altar, tapete, mesa dos mortos, vassoura, bancos, lanternas, os doze canteiros e os vasos. As plantas vão junto, e dormir, sentar, colher e montar o altar funcionam no lugar novo.
+- **Peças novas:** 96, entre móveis, aconchego, luz, paredes, miudezas, plantas, caminhos e enfeites. Muitas têm escolha de cor. As miúdas ficam em cima dos móveis, da lareira, do altar, da mesa de trabalho, das estantes e da bancada, e deslizam sozinhas para o espaço livre.
+- **Cores da casa:** paredes, chão, telhado e porta.
+- **A casa se arruma:** seis conjuntos prontos que chegam voando.
+- **Usar:** sentar, balançar, acender e apagar, ouvir o gramofone, lavar as mãos na fonte. O familiar dorme na caminha.
+- **Teclas:** R gira, C troca a cor, D faz outra igual, Delete guarda, Ctrl+Z desfaz, setas ajustam, Esc sai.
+
+Caldeirão, mesa de trabalho, estantes de potes e de tinturas, poço, círculo e lago não mudam de lugar. O jogo não deixa fechar uma passagem, e o que estiver no meio da sala some durante os ritos e volta depois.
+
+## Personalizar
+
+A aba Personalizar do menu junta tudo em sete cartões. Os quatro primeiros abrem o modo de arrumar já no lugar certo.
+
+- **A casa por fora**: dez estilos (`FACH`, em `p23.js`), com cor de parede, telhado e porta. O interior não muda de lugar.
+- **Andares**: até dois a mais, com escada, cores próprias e cinco jeitos prontos. Os móveis de um andar retirado voltam se ele for erguido de novo.
+- **O quintal**: oito climas prontos (`TEMQ`, em `p24.js`), ou chão, caminho, cerca, árvores e ar escolhidos um a um.
+- **Você**: bruxa ou bruxo, roupas, capas, chapéus, penteados, barbas, olhos, altura e enfeites (`p25.js`).
+- **Seu bicho**: doze, com nome e cor à escolha.
+- **O risco do rito**: onze desenhos e um que você mesmo faz; no chão ou na mesa, em seis cores de giz (`p26.js`).
+
+## O que há de novo na casa
+
+- **Ícones em cima das coisas:** cada ícone flutua sobre o que dá para fazer ali. De perto, ou com o mouse em cima, aparece a ação. Tocar no ícone leva a bruxa até lá e faz. O dourado é o próximo passo; se estiver fora da tela, ele fica na borda com uma seta (`p33.js`).
+- **Segredo de cada casa:** as dez fachadas escondem uma coisa. O castelo tem masmorra atrás da estante, a de pés de galinha anda até o mar, o charco ou a serra, a do barco alaga o quintal na lua cheia (`p30.js`, `p29.js`).
+- **Cozinha:** pão, sopa, bolo, geleia e vinho no fogão a lenha. Dá para servir às visitas e pôr na mesa dos mortos (`p28.js`).
+- **Ateliê:** costurar, tingir com ervas e bordar, na mesa de costura ou no tear (`p28.js`).
+- **Aprendiz:** bate de dia, depois de cinco pessoas ajudadas. Uma lição por dia; no fim, vai embora ou fica (`p28.js`).
+- **Visitas da madrugada:** seis, que não são gente, depois de três pessoas ajudadas (`p27.js`).
+- **Voar de vassoura:** de noite, até a ilha, a torre em ruínas e o topo da serra (`p29.js`).
+- **Mais bichos:** até cinco morando junto, com ninho e filhotes, em Personalizar (`p31.js`).
+- **Sabá e noite fria:** o sabá é na fogueira, em noite de lua cheia ou da roda do ano; a noite fria, perto do fogo, no inverno ou na serra gelada (`p31.js`).
+- **Porão e bosque:** abas próprias em Arrumar, com cor, luz e clima (`p32.js`).
+- **Fotografias:** tecla T. O álbum guarda doze, e cada uma pode virar quadro (`p32.js`).
+
+## Mãos, horas e calendário
+
+- **Tudo visto de cima:** feitiços, caldeirão, cozinha, bancada de ofícios, tinturas e ateliê mostram as mãos trabalhando na mesa.
+- **Entrar no risco:** em proteção, limpeza, coragem, coração, sonho e viagem, você pisa no meio do círculo. Cada uma das 12 intenções tem o seu efeito.
+- **Horas planetárias:** a hora do planeta vale no lugar da lua. Dá para esperar a certa no preparo ou com L.
+- **Calendário (K):** três semanas com lua, planeta do dia, festas, chuva e o que fica pronto. Marque um feitiço num dia, ou espere até ele.
+- **Confiança em si:** cresce a cada trabalho, nunca cai, e deixa os preparos mais fortes.
+- **Ajudante (J):** de barro, fumo ou osso. Colhe, rega, faz tinturas, varre, cozinha e busca água.
+
+## Menu e bolsa
+
+O menu (P ou Esc) tem abas, como o grimório: Hoje, Bolsa, Lugares, Visual e Ajustes. A bolsa (tecla I) guarda cada erva num bolso costurado e os vidros de tintura no elástico. Tocar numa delas mostra para que serve.
+
 ## O mundo
 
 - **Cemitério velho:** depois do bosque. Limpe o musgo das pedras com o dedo, deixe vela e um agrado, e volte à noite para escutar. O cruzeiro recebe velas para as almas.
@@ -96,6 +147,29 @@ Tudo é sintetizado na hora, sem arquivo de áudio.
 - **A música:** um tema para casa, quintal, bosque, porão, cemitério e vila. A fase da lua escolhe o modo: na nova fica rala e grave, na crescente sobe, na cheia ganha outra voz, na minguante anda de costas.
 
 No menu, em Volume, a música e o ambiente têm controles separados.
+
+## Começo, visitas e casa
+
+- **Começo guiado:** a primeira visita é acompanhada passo a passo. Dá para pular.
+- **Gente mais viva:** as visitas olham em volta, gesticulam e se sentam. A bruxa também.
+- **Regar com magia:** a água sai do poço sozinha e molha a horta inteira.
+- **A casa muda:** cada pessoa ajudada deixa uma lembrança na prateleira, e a casa vai ficando mais cheia.
+- **Guardar o progresso:** o menu gera um código para continuar em outro aparelho.
+- **Caixa do boticário:** o painel de preparo virou uma caixa de madeira com gavetas e etiquetas.
+
+## Bruxaria daqui
+
+- **Defumação, banho de descarrego, figa e simpatia:** quatro trabalhos novos, feitos com as mãos. Na defumação, a direção muda o resultado.
+- **Folhas em vaso:** capim-santo, boldo, espada-de-são-jorge e aroeira.
+- **Benzimento de cobreiro e de ventre virado.**
+- **Canteiro trancado:** beladona, meimendro, acônito e mandrágora. A chave está no porão, só abre de noite, e cada corte tem preço. São plantas tóxicas de verdade: no jogo não entram em chá, banho nem sachê.
+- **Quem mora junto:** o do borralho, o do redemoinho, a do mato e a do fundo da água. Cada um tem humor e oferenda preferida.
+
+## Do outro lado
+
+- **Sonho:** com artemísia no travesseiro, de noite, o quintal fica estranho e as coisas falam. Três conversas abrem a porta.
+- **Pele de bicho:** no círculo da lua, com uma planta do canteiro trancado, vire coruja, gato ou lebre e escute os 24 segredos da vila até o sol nascer.
+- **O espelho do porão:** para quem já sabe o nome da outra bruxa, três noites no tempo da febre.
 
 ## A magia
 
