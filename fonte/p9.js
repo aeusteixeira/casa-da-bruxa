@@ -9,7 +9,7 @@ const cerI=()=>med([['M20 4q4 6 0 10-4-4 0-10z','#f2a83a'],['M15 15h10v17H15z','
 const maior=()=>Object.keys(inv).filter(k=>inv[k]>0).sort((a,b)=>inv[b]-inv[a])[0], sente=(l,k)=>Q.clara>0&&l.includes(k)?' <q class="ct">é este</q>':prep?.meu?.ks.includes(k)?' <q class="ct">do seu feitiço</q>':'';
 const encD=()=>Q.enc===null?casoD():{...CARTAS[Q.enc],carta:Q.enc};
 // tempo: um em cada três dias chove, e os sapos avisam antes
-const chuvaH=n=>{if(n<2||ha(n*7+3,41)>.26)return null;const a=8.5+ha(n,17)*8;return[a,a+2.5+ha(n,29)*3.5]};let choA=0,choS=null,saS=0;
+const chuvaH=n=>{const q=Q.chv;if(q&&q.n===Math.floor(n))return q.a==null?null:[q.a,q.b];if(n<2||ha(n*7+3,41)>.26)return null;const a=8.5+ha(n,17)*8;return[a,a+2.5+ha(n,29)*3.5]};let choA=0,choS=null,saS=0;
 const chove=()=>{const c=chuvaH(diaN);return!!c&&hora>c[0]&&hora<c[1]}, vaiChover=()=>{const c=chuvaH(diaN);return!!c&&hora<c[0]&&hora>c[0]-3.5};
 // ---- painéis ----
 let pq=null;

@@ -1,7 +1,7 @@
 // ---- quem bate de madrugada e não é gente ----
 Object.assign(Q,{nv:{},nvD:-9,santo:'',nvN:0});
 const IN=(d,c='#8a7a5c')=>IC8(d,es8(c,.26)), IN_=(...d)=>med(d), icSim=IN('M4 5h16v11h-9l-5 4v-4H4z'), icMao=IN('M7 21v-6l-3-4 2-1 3 3V4h2v7h1V3h2v8h1V4h2v8h1V7h2v9l-3 5z');
-let nv=null, nvT=22;const nvE=()=>modo==='jogo'&&!dorme&&!visita&&!nv&&!ensV()&&!fora_()&&!VOA.on&&lg_()===0;
+let nv=null, nvT=22;const nvE=()=>!fecN()&&modo==='jogo'&&!dorme&&!visita&&!nv&&!ensV()&&!fora_()&&!VOA.on&&lg_()===0;
 // um corpo que não é boneco: malhas num grupo, com o próprio jeito de se mexer
 function corpoN(l,o={}){const g=new T3.Group(),ms=[];for(const [k,q] of Object.entries(l)){const m=new T3.Mesh(junta(q),{fl:mFl,fo:mFo,br:mBr,mt:mMt}[k]||mFl);m.castShadow=k!=='br';m.receiveShadow=true;g.add(m);ms.push(m)}mundo.add(g);const P={g,p:V(),v:V(),yc:0,ms,...o};P.mv??=(d,T)=>{g.position.y+=.03*Math.sin(T*1.7)};return P}
 const mvN=(P,d,ges)=>{if(P.br)corpo(P,d,{ges,f:3});else{P.g.position.copy(P.p);P.g.rotation.y=mixA(P.g.rotation.y,P.yc+Math.PI,amorte(d,7));P.mv(d,tempo,P,ges)}};
@@ -52,7 +52,7 @@ function nvLeito(){if(!nvE()||hora<18.4&&hora>5||ajud<3||Q.nvD===sabD()||(Q.nvN<
 function saiN(){nv.est='sai';nv.i=0;nv.rota=[...DENTRO.slice().reverse(),...ROTA.slice(4).reverse()].slice(1);nv.sen=0;nv.roda=0}
 function falaN(){const N=nv.N;abreLug(V(.45,0,.90),nv.N.n+'.',[FL+1.0,5.4,.46,CY+.15],V(-.45,0,.42));eu.yc=Math.atan2(-(nv.P.p.x-eu.p.x),-(nv.P.p.z-eu.p.z));N.L(N)}
 MAIS.push(d=>{if(!nv){if(nvE()&&ajud>=3&&(hora>22.4||hora<4.2)&&Q.nvD!==sabD()&&(Q.nvN<6||sabD()%3===0)&&(nvT-=d)<0){nvT=30;chegaN(proxN())}PORX.v=0;return}
- const W=nv,P=W.P;W.t+=d;let ges='';const ve=dxz(P.p);PORX.v=['entra','sai'].includes(W.est)&&Math.abs(P.p.z-3.5)<1.6?1.75:0;
+ const W=nv,P=W.P;W.t+=d;let ges='';const ve=dxz(P.p);PORX.v=!W.ido&&['entra','sai'].includes(W.est)&&Math.abs(P.p.z-3.5)<1.6?1.75:0;
  if(W.est==='vem'){if(anda(P,W.rota[W.i],d,1.5)&&++W.i>=W.rota.length){W.est='porta';W.t=9}}
  else if(W.est==='porta'){P.v.multiplyScalar(1-amorte(d,9));P.yc=mixA(P.yc,0,amorte(d,6));if(W.t>9&&modo==='jogo'){W.t=0;batida(P.p);avisa(W.N.bt,4.5);if(ac&&W.N.k==='lobo')rui(900,2,.12,.5)}if(W.t<1.1)ges='bate';if(W.N.k==='apr'?hora>20||hora<6:hora>5.6&&hora<12){avisa(W.N.k==='apr'?'Quem batia desistiu por hoje. Os passos eram leves.':'Quem batia foi embora com a noite.',4);W.P.ms?W.P.g.traverse(o=>o.geometry?.dispose()):0;mundo.remove(P.g);nv=null;return}}
  else if(W.est==='entra'){if(anda(P,DENTRO[W.i],d,1.3)&&++W.i>=DENTRO.length){W.est='dentro';W.t=0;avisa(W.N.oi,8)}}

@@ -102,6 +102,14 @@ A aba Personalizar do menu junta tudo em sete cartões. Os quatro primeiros abre
 - **Horas planetárias:** a hora do planeta vale no lugar da lua. Dá para esperar a certa no preparo ou com L.
 - **Calendário (K):** três semanas com lua, planeta do dia, festas, chuva e o que fica pronto. Marque um feitiço num dia, ou espere até ele.
 - **Confiança em si:** cresce a cada trabalho, nunca cai, e deixa os preparos mais fortes.
+- **Portão (N):** feche para ninguém entrar, ou deixe que ele feche sozinho de noite. Na madeira se risca a Algiz, que protege o terreno das assombrações. A quem já está batendo na porta, dá para dizer “agora não”.
+- **Medo:** quem dorme sem proteção numa noite carregada pode ser atacado e acorda com medo. As magias enfraquecem e o ajudante desobedece e racha. Uma noite protegida, meditar ou mandar um espírito embora faz o medo diminuir.
+- **Livros (R):** nove livros de três capítulos. Cada um ensina um símbolo e um ritual novo. Os fechados com corrente pedem mais conhecimento.
+- **Meditar (M):** em qualquer lugar. Dá conhecimento, confiança ou atenção, e descansa os olhos para ler mais.
+- **Pedra das oferendas:** do lado de fora do portãozinho. Galo, pomba ou cordeiro preto. Na última hora dá para soltar o bicho, e ele fica livre no gramado.
+- **Assombrações:** em algumas noites, três tipos de espírito vêm pelo caminho. Dá para mandar embora de perto, ou erguer no portãozinho uma proteção em volta do terreno, que aparece de leve quando a câmera se afasta.
+- **Quem aprende:** atende a porta, faz a magia e se despede das visitas. Dá para desligar isso, dar uns dias de folga ou mandar embora, na conversa ou no menu Hoje.
+- **Vestir (Q):** chapéu, colar, anel, pulseira, roupa e capa. São doze peças com dom próprio: umas se fazem na bancada, outras se ganham. O dom da roupa e da capa vem do bordado.
 - **Ajudante (J):** de barro, fumo ou osso. Colhe, rega, faz tinturas, varre, cozinha e busca água.
 
 ## Menu e bolsa
