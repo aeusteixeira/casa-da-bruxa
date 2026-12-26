@@ -13,9 +13,10 @@ const fbt=(u,v,n,o=4)=>{let s=0,a=.5;for(let k=0;k<o;k++){const x=u*n,y=v*n,i=Ma
 let nm=0;
 const ESTG=`{vec3 q=diffuseColor.rgb,nE=normalize(cross(dFdx(vWP),dFdy(vWP)));float up=nE.y;
 float den=step(abs(vWP.x),4.74)*step(abs(vWP.z),3.74)*step(vWP.y,2.76)+step(-1.5,vWP.x)*step(vWP.x,4.1)*step(3.5,vWP.z)*step(vWP.z,5.66)*step(vWP.y,2.5),ab=(1.-min(1.,den))*step(-40.,vWP.z);
-float vd=(q.g-max(q.r,q.b))/max(q.g,.01),g=smoothstep(-.03,.14,vd)*smoothstep(.93,.80,q.b/max(q.g,.01))*ab*(1.-.75*step(abs(vWP.x),5.5)*step(abs(vWP.z),6.1)*step(2.5,vWP.y)),lm=dot(q,vec3(.3,.6,.1)),m1=nP(vWP.xz*.33+3.),m2=nP(vWP.xz*1.7+vWP.y),ch=smoothstep(.35,.10,vWP.y);
+float vd=(q.g-max(q.r,q.b))/max(q.g,.01),g=smoothstep(-.03,.14,vd)*smoothstep(.80,.66,q.b/max(q.g,.01))*ab*(1.-.75*step(abs(vWP.x),5.5)*step(abs(vWP.z),6.1)*step(2.5,vWP.y)),lm=dot(q,vec3(.3,.6,.1)),m1=nP(vWP.xz*.33+3.),m2=nP(vWP.xz*1.7+vWP.y),ch=smoothstep(.35,.10,vWP.y);
 vec3 fo=mix(vec3(1.75,.72,.18),vec3(1.65,.42,.20),smoothstep(.35,.65,m1));fo=mix(fo,vec3(1.50,1.02,.26),smoothstep(.55,.8,m2));q=mix(q,mix(fo,vec3(1.30,.92,.44),ch*.75)*lm,g*uOut*mix(.95,.62,ch));
 q=mix(q,q*vec3(1.17,.94,.68),uOut*ab*ch*smoothstep(-.12,.02,vd));q=mix(q,q*vec3(.90,1.20,.84),g*uPrim);q=mix(q,q*vec3(1.30,1.10,.66),g*uVer);
+{float gp=smoothstep(.72,.93,up)*ab*ch,n1=nP(vWP.xz*.85+11.),n2=nP(vWP.xz*3.1+4.),n3=nP(vec2(vWP.x*6.+vWP.z*3.,vWP.z*8.)),tn=floor((n1*.6+n2*.4)*7.)/7.;q*=mix(1.,.72+.62*tn,gp);q*=1.+gp*(smoothstep(.62,.72,n3)*.17-smoothstep(.36,.26,n3)*.14);q=mix(vec3(dot(q,vec3(.3,.6,.1))),q,1.-.10*gp);q*=mix(vec3(1.),vec3(.90,1.0,.98),gp);}
 float ba=smoothstep(1.02,1.22,q.r/max(q.g,.01))*ch,s=ab*uNeve*smoothstep(.28,.62,up)*smoothstep(-.10,.16,uNeve*1.10-nP(vWP.xz*1.15)*.62-nP(vWP.xz*4.7)*.22-ba*.78-(1.-up)*.35);
 diffuseColor.rgb=mix(mix(q,vec3(lm)*vec3(.95,.97,1.05),uNeve*.38*ab),mix(vec3(.38,.42,.51),vec3(.56,.61,.70),smoothstep(.25,.7,nP(vWP.xz*.55+9.)*.7+m2*.3)),clamp(s,0.,1.)*.95);}`;
 // material facetado: cor por vértice, luz do fogo dentro de casa e sumiço pontilhado (telhado e paredes da frente)
