@@ -116,6 +116,13 @@ A aba Personalizar do menu junta tudo em sete cartões. Os quatro primeiros abre
 
 Tudo fica na mesma terra (`p43.js`): a casa no fim da trilha, a mata atrás, roças e vizinhos na descida, o cemitério depois do bosque e a vila com as ruas de trás. Cada lugar ainda carrega separado, mas a trilha por onde se sai é a mesma por onde se chega. De vassoura dá para ver tudo de cima, com o rio e as estradas.
 
+## Energia carregada
+
+Atender gente deixa alguma coisa em você e na casa (`p44.js`). A barra fica no alto, junto da confiança. Com o corpo pesado, o trabalho sai mais fraco e o bicho se afasta. Com a casa pesada, a luz rende menos, as folhas murcham e o sono não descansa.
+
+- **Você**: banho de folha na tina ao lado do poço, na banheira ou no lago.
+- **A casa**: defumar do fundo para a porta, varrer para fora, sal grosso nos cantos, arruda atrás da porta e patuás costurados à mão, que engolem o peso e um dia arrebentam.
+
 ## Menu e bolsa
 
 O menu (P ou Esc) tem abas, como o grimório: Hoje, Bolsa, Lugares, Visual e Ajustes. A bolsa (tecla I) guarda cada erva num bolso costurado e os vidros de tintura no elástico. Tocar numa delas mostra para que serve.
