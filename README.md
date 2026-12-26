@@ -133,6 +133,13 @@ Existe outra pessoa que trabalha na serra, e ela não gostou da sua casa (`p45.j
 - **O bicho**: chá, pano morno, reza e uma noite ao lado. Ele nunca morre.
 - **Quebranto**: três galhos de arruda, em cruz. Dá para cortar, devolver ou perdoar.
 
+## A placa da estrada
+
+Perto do começo da trilha tem uma placa. De tempos em tempos chega um recado de manhã, e a placa mostra o lugar novo. As histórias que você resolve ficam no **Diário das casas**, ali mesmo.
+
+- **A casa que não dorme:** ande com a lamparina até achar o cômodo pesado (a luz encolhe, a respiração vira vapor, o som some). Junte as pistas, chame pelo nome certo e escolha como conversar: copo, pêndulo, chama, espelho, pela boca de alguém da casa, ou **emprestando o seu corpo**, só a voz ou inteiro. Tem quem minta sobre quem é. Descubra o que prende cada um, e aí ele vai em paz, fica de guarda, ou sai à força: erva batida nas paredes, fumaça do fundo para a porta, sal nos cantos e pólvora na soleira.
+- **O velório:** cubra os espelhos, acenda as velas, pare o relógio, sirva o café, escute a família e reze até o dia nascer. Às três da manhã, alguém aparece na porta da cozinha. O que ele precisa ouvir está no que a família contou. No fim, você decide quanto cobra.
+
 ## Menu e bolsa
 
 O menu (P ou Esc) tem abas, como o grimório: Hoje, Bolsa, Lugares, Visual e Ajustes. A bolsa (tecla I) guarda cada erva num bolso costurado e os vidros de tintura no elástico. Tocar numa delas mostra para que serve.
