@@ -2,7 +2,7 @@
 
 Jogo de bruxaria tradicional em 3D low poly sombrio, estilo maquete, com câmera de cima a 45°, em um único arquivo (`index.html`), feito com three.js. Abra no navegador e jogue.
 
-Você é uma bruxa num chalé em uma ilhota. As pessoas batem na porta com um pedido, você colhe ervas no quintal, escolhe vela, pedra e runa, olha a lua e prepara chás, banhos e sachês. Não dá para perder: todo preparo ajuda um pouco, e o caderno conta o que faltou.
+Você é uma bruxa num chalé no fim de uma trilha. As pessoas batem na porta com um pedido, você colhe ervas no quintal, escolhe vela, pedra e runa, olha a lua e prepara chás, banhos e sachês. Não dá para perder: todo preparo ajuda um pouco, e o caderno conta o que faltou.
 
 ## Controles
 
@@ -22,7 +22,7 @@ No fim dá para encerrar o trabalho: agradecer, abafar a vela e guardar as cinza
 
 - **Altar:** objetos de cada elemento, presentes de quem você ajudou e achados do bosque. O elemento certo dá força ao pedido.
 - **Benzimento:** alguns pedidos se resolvem com ramo verde, água e palavra. É uma tradição viva no Brasil; as falas foram escritas para o jogo.
-- **Bosque velho:** do outro lado da ponte a oeste. Quatro ervas que só crescem lá, cinco achados por dia e um carvalho que aceita oferendas.
+- **Bosque velho:** seguindo a trilha a oeste. Quatro ervas que só crescem lá, cinco achados por dia e um carvalho que aceita oferendas.
 - **Quem volta:** doze pessoas têm uma história em três partes, e algumas se cruzam.
 - **Familiar:** gato, corvo, coruja ou sapo. Ele acompanha, mostra o caminho e percebe o que a pessoa não contou.
 
@@ -111,6 +111,10 @@ A aba Personalizar do menu junta tudo em sete cartões. Os quatro primeiros abre
 - **Quem aprende:** atende a porta, faz a magia e se despede das visitas. Dá para desligar isso, dar uns dias de folga ou mandar embora, na conversa ou no menu Hoje.
 - **Vestir (Q):** chapéu, colar, anel, pulseira, roupa e capa. São doze peças com dom próprio: umas se fazem na bancada, outras se ganham. O dom da roupa e da capa vem do bordado.
 - **Ajudante (J):** de barro, fumo ou osso. Colhe, rega, faz tinturas, varre, cozinha e busca água.
+
+## A terra em volta
+
+Tudo fica na mesma terra (`p43.js`): a casa no fim da trilha, a mata atrás, roças e vizinhos na descida, o cemitério depois do bosque e a vila com as ruas de trás. Cada lugar ainda carrega separado, mas a trilha por onde se sai é a mesma por onde se chega. De vassoura dá para ver tudo de cima, com o rio e as estradas.
 
 ## Menu e bolsa
 
