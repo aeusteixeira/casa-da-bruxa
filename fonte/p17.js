@@ -22,7 +22,7 @@ const ENS=[null,
  {t:'“Faça na mesa, um passo de cada vez. Vela e fumaça vêm antes de tudo, sempre. Se a mão travar, o Grimório ajuda.”',ok:()=>!!feito||ajud>0},
  {t:'“Entregue na mão e olhe nos olhos. Metade do remédio é essa.”',ok:()=>ajud>0},
  {m:()=>[CAMA,'Dormir'],t:'“Chega por hoje. Vá para a cama. Amanhã a casa vai lhe mostrar mais um pedaço dela.”',ok:()=>dorme>0}];
-const ABN=[null,{l:'por',t:'“O chão perto da estante é oco. Levante o alçapão quando estiver com coragem.”'},{l:'bosque',t:'“O espinheiro da porteira se abriu sozinho. Quer dizer que o bosque deixou você entrar.”'},{l:'vil',t:'“Já falam de você lá embaixo. À noite, siga o caminho da frente e bata nas portas.”'},{l:'cem',t:'“No fundo do bosque há um portão de ferro. Quem está ali também foi gente. Entre com calma.”'}];
+const ABN=[null,{l:'por',t:'“O chão perto da estante é oco. Levante o alçapão quando estiver com coragem.”'},{l:'bosque',t:'“O espinheiro da porteira se abriu sozinho. Quer dizer que o bosque deixou você entrar.”'},{l:'vil',t:'“Já falam de você lá embaixo. À noite, siga o caminho da frente e bata nas portas.”'},{l:'cem',t:'“Na placa da estrada apareceu um nome que estava apagado: o do cemitério velho. Quem está lá também foi gente. Vá com calma.”'}];
 let bilA='', ensT=0, bilF=0;const ensM=()=>Q.ens>0&&Q.ens<8&&!(visita&&visita.est!=='sai')&&ENS[Q.ens].m?.()||null, ensV=()=>Q.ens>0&&Q.ens<8&&(Q.ens<4||Q.ens===7);
 function bilhete(t,b){bilA=t;$('bilT').textContent=t;$('bilX').textContent=b;if(t&&ac)som1('folha')}
 $('bilX').onclick=e=>{e.currentTarget.blur();if(Q.ens<8){Q.ens=99;avisa('Está bem. A casa inteira está aberta. O menu tem “Onde fica”.',5);proxV=Math.min(proxV,6);salva()}bilF=0;bilhete('','')};

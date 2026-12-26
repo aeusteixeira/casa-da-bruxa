@@ -92,6 +92,8 @@ A aba Personalizar do menu junta tudo em sete cartões. Os quatro primeiros abre
 - **Voar de vassoura:** de noite, até a ilha, a torre em ruínas e o topo da serra (`p29.js`).
 - **Mais bichos:** até cinco morando junto, com ninho e filhotes, em Personalizar (`p31.js`).
 - **Sabá e noite fria:** o sabá é na fogueira, em noite de lua cheia ou da roda do ano; a noite fria, perto do fogo, no inverno ou na serra gelada (`p31.js`).
+- **Terra e clima (`p59.js`):** cada erva tem estação, sede, resistência ao frio e tempo próprios. A terra seca, cansa a cada colheita e volta com descanso, cinza ou adubo do cercado. O tempo muda aos poucos (sol, calor, nublado, vento, chuva, temporal, geada) e avisa na véspera por sinais. Geada queima as plantas de calor, a não ser que a horta esteja coberta de palha.
+- **Gestos (`p60.js`):** cada passo escolhe pela palavra a ferramenta, o gesto da personagem e o que fica no lugar. Cavar abre buraco e levanta monte, colher solta folha que vai para a bolsa, regar derrama água. Passo novo já nasce com isso; para mudar, é a tabela `VRB`.
 - **Porão e bosque:** abas próprias em Arrumar, com cor, luz e clima (`p32.js`).
 - **Fotografias:** tecla T. O álbum guarda doze, e cada uma pode virar quadro (`p32.js`).
 
@@ -114,7 +116,7 @@ A aba Personalizar do menu junta tudo em sete cartões. Os quatro primeiros abre
 
 ## A terra em volta
 
-Tudo fica na mesma terra (`p43.js`): a casa no fim da trilha, a mata atrás, roças e vizinhos na descida, o cemitério depois do bosque e a vila com as ruas de trás. Cada lugar ainda carrega separado, mas a trilha por onde se sai é a mesma por onde se chega. De vassoura dá para ver tudo de cima, com o rio e as estradas.
+Tudo fica na mesma terra (`p43.js`): a casa no fim da trilha, a mata atrás, roças e vizinhos na descida, a vila com um desenho próprio para cada casa (`p58.js`), e riacho, pomar, ruína e capelinha em volta. A vila tem as ruas de trás e a do outro lado do rio. Cada lugar ainda carrega separado, mas a trilha por onde se sai é a mesma por onde se chega. De vassoura dá para ver tudo de cima, com o rio e as estradas.
 
 ## Energia carregada
 
@@ -181,7 +183,7 @@ O menu (P ou Esc) tem abas, como o grimório: Hoje, Bolsa, Lugares, Visual e Aju
 
 ## O mundo
 
-- **Cemitério velho:** depois do bosque. Limpe o musgo das pedras com o dedo, deixe vela e um agrado, e volte à noite para escutar. O cruzeiro recebe velas para as almas.
+- **Cemitério velho:** pela placa da estrada. Limpe o musgo das pedras com o dedo, deixe vela e um agrado, e volte à noite para escutar. O cruzeiro recebe velas para as almas.
 - **Vila à noite:** pelo portão, das 18h às 5h. As janelas acesas são de gente que você já ajudou. Dá para bater, conversar e riscar um sinal de proteção na porta.
 - **Casos difíceis:** três pedidos que levam mais de um passo e passam pela vila, pelo cemitério, pelo espelho e pela mesa. Cada um tem dois caminhos.
 

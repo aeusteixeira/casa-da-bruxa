@@ -8,7 +8,7 @@ function novoL(k,o){NL[k]=o;o.l=o.c.z>2450?2.98:o.c.z>2250?2.97:o.c.z>2050?2.95:
 function margN(p){const o=NL[kNL(p)];if(!o)return;p.x=cl(p.x,o.c.x-o.w/2+.3,o.c.x+o.w/2-.3);p.z=cl(p.z,o.c.z-o.d/2+.3,o.c.z+o.d/2-.2)}
 function montaL_n(k){const o=NL[k],g=gNL[k];if(g.userData.ok)return;g.userData.ok=1;const n0=SOL.length;comS(o.s||600,()=>{em('nl_'+k);o.faz(qE(o.c),g,o.c)});fechaPT('nl_'+k,g);fechaT('nl_'+k,g);for(const s of SOL.slice(n0))s.y1=9;carimba(GRA[o.l],SOL.slice(n0),GZT[o.l])}
 function vaiL_n(k,som){const o=NL[k];leva(V(o.c.x+o.e[0],0,o.c.z+o.e[1]),o.e[2]??0,()=>{montaL_n(k);limPN();o.chega?.()},som)}
-const voltaL=()=>{const o=NL[kNL(eu.p)];leva(V(CAM(17.4),0,17.4),Math.PI,()=>{limPN();o?.sai?.()},'porta')};
+const voltaL=()=>{const o=NL[kNL(eu.p)];leva(V(CAM(17.4),0,17.4),0,()=>{limPN();o?.sai?.()},'porta')};
 function limPN(){for(const p of PN.splice(0))some(p)}
 function gentN(o,x,z,yc,f){const P=bonN(o,f);P.p.set(x,0,z);P.yc=yc;P.g.position.copy(P.p);PN.push(P);return P}
 MAIS.push(d=>{const v=inNL(),k=v?kNL(eu.p):null;for(const q in gNL)gNL[q].visible=q===k;if(k!==NL.at_){NL.at_=k;for(let i=60;i<72;i++)chE[i]=[0,-50,0,0]}if(!v){if(PN.length)limPN();return}malha();montaL_n(k);const o=NL[k];ENT[o.l].set(o.c.x+o.e[0],0,o.c.z+o.e[1]);if(o.dentro){dome.visible=false;chuM.visible=false}sol.target.position.copy(o.c);sol.position.copy(o.c).addScaledVector(alvoS,55);o.luz?.(d,o.c);for(const P of PN){if(P.olha)P.yc=mixA(P.yc,Math.atan2(-(eu.p.x-P.p.x),-(eu.p.z-P.p.z)),amorte(d,1.5));corpo(P,d,{sen:P.senta||0,ges:P.ges||''})}});
@@ -134,7 +134,7 @@ PIR.plac=/estrada/i;IC.plac='M12 21V4M5 6h11l3 2-3 2H5zM19 12H8l-3 2 3 2h11z';PI
 const DEST=[];// [id, ícone, cor, nome, () => texto ou null, ir]
 function abrePl(){abreLug(V(PLA.x,0,PLA.z),'Onde o caminho se divide.',[1.2,5.0,.42,CY],V(PLA.x-1.0,0,PLA.z+.2));eu.yc=Math.atan2(-(PLA.x-eu.p.x),-(PLA.z-eu.p.z));uiPl()}
 function uiPl(){const l=DEST.map(([id,ic,c,n,t,go])=>{const x=t();return x==null?null:op2(IC8(ic,c),n,x,()=>{const f=go();if(f)f()})}).filter(Boolean);convL('Para onde?',l.length?'O nome dos lugares mudou de letra desde ontem.':'Por enquanto, a estrada só vai e volta.',l.length?'Quem chama está esperando. O que não chama, também.':'Quando precisarem de você em outro lugar, o recado chega de manhã.',[...l,...(Q.diar.length?[op2(IC8('M5 4h14v16H5zM9 4v16','#5a4a3a'),'Diário das casas',`${Q.diar.length} ${Q.diar.length>1?'histórias':'história'}.`,()=>convL('Diário das casas','Com a sua letra.',Q.diar.slice(0,12).map(d=>`<b>Dia ${+d.d}. ${esc_(d.t)}.</b> ${esc_(d.x)}`).join('</p><p>'),[op2(IC8('M20 12H5M10 6l-6 6 6 6','#5a5a66'),'Voltar à placa','',uiPl)]))]:[])])}
-ACL.push(l=>{if(lg_()||Q.ens<8||son)return;const q=dxz(PLA);if(q<1.35)l.push([q-.5,{t:'Pegar a estrada',ic:IC8(IC.plac,'#6a5030'),f:abrePl}])});
+ACL.push(l=>{if(lg_()||Q.ens<8&&!ab_('cem')||son)return;const q=dxz(PLA);if(q<1.35)l.push([q-.5,{t:'Pegar a estrada',ic:IC8(IC.plac,'#6a5030'),f:abrePl}])});
 const irL=k=>()=>{fechaQ();vaiL_n(k)};
 DEST.push(['casa','M4 11l8-7 8 7v9H4zM10 20v-5h4v5M8 12h.5M15.500 12h.5','#4a4a6a','A casa que não dorme',()=>{const c=Q.cham.casa;return c&&c.f!==4?`${caC().fam}. ${c.f>1?'Alguém espera a conversa terminar.':'Bate, arrasta e esfria. Pediram que você vá.'}`:null},irL('casa')]);
 // os recados chegam de manhã

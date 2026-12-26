@@ -5,7 +5,7 @@ const pinD=new Map(), pinA={};let piT=0,piL=[],piN=0;
 const denP=p=>Math.abs(p.x)<4.6&&Math.abs(p.z)<3.6;
 // tudo o que existe no lugar onde a bruxa está
 function listaP(){const L=lg_(),l=[],a=(id,n,p,c,ic=id,h)=>l.push({id,n,p,c,ic,h:h??PIA[ic]??PIA[id]??1.5}),W=visita,den=dentroC();if(fora_())return l;
- for(const g of LUGS){if(g.er||g.id==='coz'||g.id==='atel'||g.id==='seg'||(g.pr||0)!==L||!temL(g))continue;if(!L&&(g.id==='casa'?den:denP(g.p)!==den))continue;a(g.id,g.n,g.p,g.c)}
+ for(const g of LUGS){if(g.er||g.id==='coz'||g.id==='atel'||g.id==='seg'||g.id==='cem'||(g.pr||0)!==L||!temL(g))continue;if(!L&&(g.id==='casa'?den:denP(g.p)!==den))continue;a(g.id,g.n,g.p,g.c)}
  if(L===0||L===1||L===4||L===5){if(L>3)a('esc','Escada',furo(L),'#ffd9a0');const v=new Set;for(const p of PC){const ic=PIF[p.t];if(!ic||p.t==='tear'||lgP(p)!==L||!L&&denP(p)!==den||v.has(p.t)||ic==='esc'&&L>3)continue;v.add(p.t);a('f_'+p.t,CT[p.t].n,V(p.x,0,p.z),'#d8b070',ic,Math.min(CT[p.t].h||1,1.5)+.2)}}
  if(L===2)TUM.forEach((t,i)=>a('t'+i,i===4&&!Q.nomeJ?'Pedra sem nome':t.n,t.pt,'#a8b4c8','cem',1.6));if(L===3)HOU.forEach((h,i)=>a('h'+i,h.n,h.pt,'#ffc070','casa',2.5));
  if(L===2.7){const k=lugTE(eu.p),C=TE[k],b=(id,n,x,z,c,ic,h=1.4)=>a('d'+id,n,V(C.x+x,0,C.z+z),c,ic,h);b('v','Vassoura',2,4,'#c8b8e8','vass');if(k==='ilha'){b('c','Concha',3.3,1.3,'#f0c8b8','con',1);b('p','Poça da lua',-1.6,.6,'#f0ecd0','lua',.8)}if(k==='torre'){b('s','Sino rachado',1.9,1.7,'#d8b070','sino',1.9);b('p','Parede escrita',-1.2,-1.9,'#c9a0ff','mesa',1.8)}if(k==='serra'){b('d','Monte de pedras',1.6,-.9,'#c8bda2','ped',1.3);b('e','O vale',2.6,2,'#e4ecff','vent',1.2);b('h','Harpa de vento',-1.6,1.4,'#a8d8c8','har',2)}}

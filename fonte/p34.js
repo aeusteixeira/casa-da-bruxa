@@ -13,7 +13,7 @@ document.head.insertAdjacentHTML('beforeend','<style>#tmp{position:fixed;inset:0
 const TMP={on:0};
 function passaT(t,cb){if(TMP.on||t<=agoraT())return;solta();const t0=agoraT(),lo=t-t0>1.01;Object.assign(TMP,{on:1,t0,t1:t,a:0,lo,D:lo?Math.min(6,2.6+(t-t0)*.45):2.4+(t-t0)*1.6,cb});eu.v.set(0,0,0);$('tmp').hidden=false;$('tmp').classList.toggle('lo',lo);TMP.k=-1;if(ac){coro(50,ac.currentTime,.035,TMP.D+.5);sino([62,69,74])}}
 // de meio dia em meio dia: as plantas crescem, e o ajudante trabalha enquanto você espera
-function cresceT(dt){for(let r=dt*24;r>.01;r-=12){const q=Math.min(12,r);for(const c of canteiros)if(!c.ven)c.cr=Math.min(1,c.cr+.9*q/12);ajuTudo(Math.ceil(q*1.5))}}
+function cresceT(dt){for(let r=dt*24;r>.01;r-=12){const q=Math.min(12,r);ajuTudo(Math.ceil(q*1.5))}}
 MAIS.push(d=>{const T=TMP;if(!T.on)return;T.a=Math.min(1,T.a+d/T.D);const k=T.a*T.a*(3-2*T.a),t=mix(T.t0,T.t1,k);while(Math.floor(t)>diaN){hora=0;novoDia()}hora=Math.max(0,Math.min(23.9999,(t-diaN)*24));relogio(0);if(!T.lo)tS=0;
  const f=nFase();if(T.k!==f&&T.lo){T.k=f;const c=$('tmpL').getContext('2d');c.clearRect(0,0,160,160);pintaLua(c,80,80,74,f/8)}const s=T.lo?`${DIAS[diaSem()][0]}, ${FASES[f].toLowerCase()}`:`${Math.floor(hora)}h, hora ${DIAS[horaP()][1]}`;if($('tmpT').textContent!==s)$('tmpT').textContent=s;
  if(T.a>=1){T.on=0;cresceT(T.t1-T.t0);AJ.lt=agoraT();for(const c of canteiros)mostraC(c);$('tmp').hidden=true;$('tmp').classList.remove('lo');mostraCura();relogio(0);tS=0;salva();if(ac)sino([67,74]);T.cb?.()}});
