@@ -2,7 +2,7 @@
 Object.assign(Q,{ins:0,insV:0});
 const INSN=[['',''],['Sono leve','As magias saem um pouco mais fracas, e quem ajuda se distrai.'],['Com medo','As magias falham mais, e quem ajuda começa a se desfazer.'],['Sem chão','Quase nada obedece. A casa espera você cuidar dela primeiro.']];
 document.head.insertAdjacentHTML('beforeend','<style>#cofX.med{color:#ff9a7a}</style>');
-function medo(n){const a=Q.ins;if(n>0&&eqU('dente')&&Math.random()<.5){setTimeout(()=>avisa('O dente de lobo esquentou no seu peito, e o susto passou reto.',6),4600);return}Q.ins=cl(a+n,0,3);if(Q.ins===a)return;mostraCf();if(Q.ins<a&&!Q.ins)setTimeout(()=>avisa('O medo passou. A mão voltou a ficar firme.',5),1800)}
+function medo(n){const a=Q.ins;if(n>0&&vestP('la')&&Math.random()<.25)return;if(n>0&&eqU('dente')&&Math.random()<.5){setTimeout(()=>avisa('O dente de lobo esquentou no seu peito, e o susto passou reto.',6),4600);return}Q.ins=cl(a+n,0,3);if(Q.ins===a)return;mostraCf();if(Q.ins<a&&!Q.ins)setTimeout(()=>avisa('O medo passou. A mão voltou a ficar firme.',5),1800)}
 // noite em paz: g = a proteção segurou alguma coisa
 function noiteQ(g){if(temE()||g){const t=Q.ins;medo(-2);if(Q.aju?.q)Q.aju.q=Math.max(0,Q.aju.q-.5);if(t&&Q.ins)setTimeout(()=>avisa('Você dormiu melhor. Mais uma noite assim, e o medo passa.',6),4200)}else if(Q.ins>1){const k=['pao','sopa','bolo','geleia'].find(c=>temC(c)>0);let t='';if(k){Q.com[k]--;t=`${COMN[k]} amanheceu com mofo, de um dia para o outro.`}else if(aguaL>0){aguaL--;t='Uma jarra de água da lua amanheceu turva.'}else t='As velas da casa amanheceram todas apagadas.';setTimeout(()=>avisa(t+' A casa está sentindo o seu medo.',7),4200)}}
 // acordar depois de um ataque: conta o que houve e o que muda

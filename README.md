@@ -62,7 +62,7 @@ Os desenhos das cartas, as frases das leituras e os versos dos nós foram feitos
 Botão "Arrumar a casa" (tecla B). O tempo segue devagar enquanto você arruma.
 
 - **Mudar de lugar:** cama, poltrona, altar, tapete, mesa dos mortos, vassoura, bancos, lanternas, os doze canteiros e os vasos. As plantas vão junto, e dormir, sentar, colher e montar o altar funcionam no lugar novo.
-- **Peças novas:** 96, entre móveis, aconchego, luz, paredes, miudezas, plantas, caminhos e enfeites. Muitas têm escolha de cor. As miúdas ficam em cima dos móveis, da lareira, do altar, da mesa de trabalho, das estantes e da bancada, e deslizam sozinhas para o espaço livre.
+- **Peças novas:** 96, entre móveis, aconchego, luz, paredes, miudezas, plantas, caminhos e enfeites. Muitas têm escolha de cor. As miúdas ficam em cima dos móveis, da lareira, do altar, da mesa de trabalho, e das estantes, e deslizam sozinhas para o espaço livre.
 - **Cores da casa:** paredes, chão, telhado e porta.
 - **A casa se arruma:** seis conjuntos prontos que chegam voando.
 - **Usar:** sentar, balançar, acender e apagar, ouvir o gramofone, lavar as mãos na fonte. O familiar dorme na caminha.
@@ -185,9 +185,35 @@ O menu (P ou Esc) tem abas, como o grimório: Hoje, Bolsa, Lugares, Visual e Aju
 - **Vila à noite:** pelo portão, das 18h às 5h. As janelas acesas são de gente que você já ajudou. Dá para bater, conversar e riscar um sinal de proteção na porta.
 - **Casos difíceis:** três pedidos que levam mais de um passo e passam pela vila, pelo cemitério, pelo espelho e pela mesa. Cada um tem dois caminhos.
 
+## Material e ferramenta
+
+- **A pedreira:** pedra, barro, ferro, terra colorida e, às vezes, cristal. Fica na placa da estrada. Tem uma picareta velha cravada na pedra.
+- **A mata funda:** madeira, resina, osso e a toca do lobo. O machado velho está num toco.
+- **Cada ponto tem um gesto** e descansa alguns dias depois de usado. Pedra solta, barro e galho saem com a mão, mesmo sem ferramenta.
+- **Ferramenta gasta.** O conserto é na bancada de casa, aba Conserto. Com ferro, ela dura mais e rende mais.
+- **Dente de lobo** não se arranca: ou ele cai, ou o lobo dá.
+- O que você trouxe aparece na Bolsa.
+
+## Os que vão longe
+
+- **Ajudantes de viagem:** até três, feitos na bancada, de palha, barro, madeira e raiz ou pedra. Cada um carrega, demora e dura de um jeito.
+- **Buscam material** em lugar que você já visitou, e voltam horas depois. Cristal e dente de lobo, só você.
+- **O corpo gasta.** O painel diz quantas viagens faltam, e avisa quando a próxima é a última. Dá para remendar em casa.
+- **O coração fica.** Se ele não voltar, o coração está no lugar aonde foi (ou um corvo traz, dias depois). Com ele, você refaz o mesmo ajudante, com nome e lembranças.
+- O ajudante da casa não viaja e não corre esse risco.
+
+## O cercado, a lã e a seda
+
+- **O cercado** fica nos fundos do quintal, atrás do laguinho. A cerca caiu: com madeira, você levanta.
+- **Bichos:** o vizinho troca ovelha, galinha, cabra e bicho-da-seda por material. Dão lã, ovo, pena, leite e casulo.
+- **Cuidado:** comida no cocho e carinho. Bicho esquecido não morre, só para de dar. O ajudante da casa pode pôr a comida.
+- **Pano:** no ateliê, abra a fibra, fie e teça. Cada roupa usa um pano. A lã segura parte dos sustos, e a seda ajuda a confiança.
+- **Colares:** peça (dente, pena, osso, cristal) e intenção. Trabalhos daquele tipo saem mais fortes.
+- **Casa:** móvel, cor, cerca, caminho e fachada pedem material na primeira vez. Depois são seus para sempre. Tinta é terra colorida com ovo ou leite, como nas igrejas antigas.
+
 ## A bancada de ofícios
 
-Fica ao lado da casa, perto do círculo de pedras.
+Fica dentro de casa, na mesma mesa da costura, e muda de lugar junto com ela. O quintal ficou livre naquele canto.
 
 - **Velas:** derreter, mergulhar o pavio sete vezes, rolar na erva e riscar a runa com alfinete. A vela riscada para um pedido pega mais fundo quando ele chega.
 - **Garrafa de bruxa:** pregos, linha vermelha, sal, vinagre e lacre. Enterra-se de boca para baixo na soleira de uma casa da vila.

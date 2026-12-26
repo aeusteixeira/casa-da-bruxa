@@ -1,10 +1,10 @@
 // ---- lugares novos: cada um tem o seu chão, a sua luz e o seu motivo ----
 Object.assign(Q,{cham:{},feitos:{},diar:[],rep:0,chX:-1,csN:0});
 const NL={at_:null}, gNL={}, PN=[];IC.lupa='M10 4a6 6 0 1 0 .1 0zM14.500 14.500L21 21';IC.fant='M12 3a5 5 0 0 0-5 5v12l2.500-2 2.500 2 2.500-2 2.500 2V8a5 5 0 0 0-5-5zM10 9v1M14 9v1';
-ENT[2.9]=V();ENT[2.95]=V();ENT[2.97]=V();GZT[2.97]=2350-13;GRA[2.97]=new Uint8Array(GW*GH).fill(1);GZT[2.9]=1950-13;GZT[2.95]=2150-13;GRA[2.9]=new Uint8Array(GW*GH).fill(1);GRA[2.95]=new Uint8Array(GW*GH).fill(1);
-const kNL=p=>{const f=p.z>2250?2.97:p.z>2050?2.95:2.9;let m=null,d=1e9;for(const k in NL)if(NL[k]?.l===f){const q=Math.abs(NL[k].c.x-p.x);if(q<d){d=q;m=k}}return m}, inNL=()=>lg_()>=2.9&&lg_()<3;
+ENT[2.9]=V();ENT[2.95]=V();ENT[2.97]=V();ENT[2.98]=V();GZT[2.98]=2550-13;GRA[2.98]=new Uint8Array(GW*GH).fill(1);GZT[2.97]=2350-13;GRA[2.97]=new Uint8Array(GW*GH).fill(1);GZT[2.9]=1950-13;GZT[2.95]=2150-13;GRA[2.9]=new Uint8Array(GW*GH).fill(1);GRA[2.95]=new Uint8Array(GW*GH).fill(1);
+const kNL=p=>{const f=p.z>2450?2.98:p.z>2250?2.97:p.z>2050?2.95:2.9;let m=null,d=1e9;for(const k in NL)if(NL[k]?.l===f){const q=Math.abs(NL[k].c.x-p.x);if(q<d){d=q;m=k}}return m}, inNL=()=>lg_()>=2.9&&lg_()<3;
 // k, centro, tamanho, e o que faz
-function novoL(k,o){NL[k]=o;o.l=o.c.z>2250?2.97:o.c.z>2050?2.95:2.9;gNL[k]=new T3.Group();gNL[k].visible=false;mundo.add(gNL[k]);const g=GRA[o.l];for(let j=0;j<GH;j++)for(let i=0;i<GW;i++){const x=GX+i*GN-o.c.x,z=GZT[o.l]+j*GN-o.c.z;if(o.ok?o.ok(x,z):Math.abs(x)<o.w/2-.35&&z>-o.d/2+.35&&z<o.d/2-.25)g[j*GW+i]=0}}
+function novoL(k,o){NL[k]=o;o.l=o.c.z>2450?2.98:o.c.z>2250?2.97:o.c.z>2050?2.95:2.9;gNL[k]=new T3.Group();gNL[k].visible=false;mundo.add(gNL[k]);const g=GRA[o.l];for(let j=0;j<GH;j++)for(let i=0;i<GW;i++){const x=GX+i*GN-o.c.x,z=GZT[o.l]+j*GN-o.c.z;if(o.ok?o.ok(x,z):Math.abs(x)<o.w/2-.35&&z>-o.d/2+.35&&z<o.d/2-.25)g[j*GW+i]=0}}
 function margN(p){const o=NL[kNL(p)];if(!o)return;p.x=cl(p.x,o.c.x-o.w/2+.3,o.c.x+o.w/2-.3);p.z=cl(p.z,o.c.z-o.d/2+.3,o.c.z+o.d/2-.2)}
 function montaL_n(k){const o=NL[k],g=gNL[k];if(g.userData.ok)return;g.userData.ok=1;const n0=SOL.length;comS(o.s||600,()=>{em('nl_'+k);o.faz(qE(o.c),g,o.c)});fechaPT('nl_'+k,g);fechaT('nl_'+k,g);for(const s of SOL.slice(n0))s.y1=9;carimba(GRA[o.l],SOL.slice(n0),GZT[o.l])}
 function vaiL_n(k,som){const o=NL[k];leva(V(o.c.x+o.e[0],0,o.c.z+o.e[1]),o.e[2]??0,()=>{montaL_n(k);limPN();o.chega?.()},som)}
@@ -12,7 +12,7 @@ const voltaL=()=>{const o=NL[kNL(eu.p)];leva(V(CAM(17.4),0,17.4),Math.PI,()=>{li
 function limPN(){for(const p of PN.splice(0))some(p)}
 function gentN(o,x,z,yc,f){const P=bonN(o,f);P.p.set(x,0,z);P.yc=yc;P.g.position.copy(P.p);PN.push(P);return P}
 MAIS.push(d=>{const v=inNL(),k=v?kNL(eu.p):null;for(const q in gNL)gNL[q].visible=q===k;if(k!==NL.at_){NL.at_=k;for(let i=60;i<72;i++)chE[i]=[0,-50,0,0]}if(!v){if(PN.length)limPN();return}malha();montaL_n(k);const o=NL[k];ENT[o.l].set(o.c.x+o.e[0],0,o.c.z+o.e[1]);if(o.dentro){dome.visible=false;chuM.visible=false}sol.target.position.copy(o.c);sol.position.copy(o.c).addScaledVector(alvoS,55);o.luz?.(d,o.c);for(const P of PN){if(P.olha)P.yc=mixA(P.yc,Math.atan2(-(eu.p.x-P.p.x),-(eu.p.z-P.p.z)),amorte(d,1.5));corpo(P,d,{sen:P.senta||0,ges:P.ges||''})}});
-{const f=(k)=>()=>{const o=NL[kNL(eu.p)];if(!o)return null;const l=[],p=(x,z,r,t,f,ic)=>{const q=Math.hypot(eu.p.x-o.c.x-x,eu.p.z-o.c.z-z);if(q<r)l.push([q,{t,f,ic}])};o.ac(p);p(o.e[0],o.e[1],1.1,o.st||'Voltar para casa',voltaL);l.sort((a,b)=>a[0]-b[0]);return l[0]?.[1]||null};ACX[2.9]=f();ACX[2.95]=f();ACX[2.97]=f()}
+{const f=(k)=>()=>{const o=NL[kNL(eu.p)];if(!o)return null;const l=[],p=(x,z,r,t,f,ic)=>{const q=Math.hypot(eu.p.x-o.c.x-x,eu.p.z-o.c.z-z);if(q<r)l.push([q,{t,f,ic}])};o.ac(p);p(o.e[0],o.e[1],1.1,o.st||'Voltar para casa',voltaL);l.sort((a,b)=>a[0]-b[0]);return l[0]?.[1]||null};ACX[2.9]=f();ACX[2.95]=f();ACX[2.97]=f();ACX[2.98]=f()}
 // a luz da lamparina, na mão
 let laM=0;function luzLam(d,f=1,c='#ffb870'){laM+=d;const t=.92+.05*Math.sin(laM*7.3)+.04*Math.sin(laM*13);lampada.position.set(eu.p.x+.35,1.35,eu.p.z+.45);lampada.color.set(c);lampada.intensity=13*f*t;fogoL.intensity=0}
 let flA=0;function clarao(p,c='#fff0d0'){flA=1;magia(p,c,60,1.4);fumo(p,26,{s:1.7,e:2.2,c:'#cfc8bc',at:.5});if(ac){rui(90,1,.9,.7,'lowpass',.002);rui(2600,.8,.5,.35,'bandpass',.002)}}
