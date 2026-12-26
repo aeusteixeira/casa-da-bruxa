@@ -390,7 +390,7 @@ function camera(d){const pr=(modo==='prep'||modo==='livro'&&prep)&&prep,F=modo==
   if(modo==='menu'||modo==='pausa'){bruxa.g.visible=!(vi&&visS==='bicho');if(vi&&visS==='bicho'){al.copy(fmP).y=fmP.y+.40;D=ret?4.8:3.3;P=.52;Y=Math.atan2(fmP.x-eu.p.x,fmP.z-eu.p.z)+.35;FG[fam].rotation.y=Y-.42}else if(vi){al.y+=.10;D=ret?10.8:6.8;P=.36;Y=eu.yc+Math.PI-.30}else if(modo==='menu'){al.set(1.0,-1.2,4.4);D=ret?108:80;P=.66;Y=.62+.16*Math.sin(tempo*.12)}sx=ret?0:vi?-.36:-.30;sy=ret?-.50:0}
   else if(modo==='altar'){al.copy(ALP).add(V(-.05,.02,0));D=(ret?5.6:4.3);P=.80;Y=.95;sx=ret?0:.34;sy=ret?-.46:0}
   else if(modo==='arr'){al.set(ARq8.x,ARq8.den===6?2.6+NAN()*1.0:ARq8.den?FL+.4:.3,ARq8.z);D=ARq8.D*(ret?1.5:1);P=ARq8.den===6?.42:ARq8.den?.98:.92;Y=yaw;sx=ret?0:.30;sy=ret?-.42:0}
-  else if(modo==='quin'&&pq){const q=QC[pq.id];al.copy(q[0]).setY(q[1]);D=q[2]*(ret?1.3:1);P=q[3];Y=q[4];if(pq.vis){al.y=.72;D=ret?4.2:3.1;P=.60}if(pq.agua){al.set(eu.p.x,.35,eu.p.z);D=ret?7.5:6;P=.50;Y=.35}sx=ret?0:.34;sy=ret?-.46:0}
+  else if(modo==='quin'&&pq){const q=QC[pq.id];al.copy(q[0]).setY(q[1]);D=q[2]*(ret?innerWidth<innerHeight*.52?1.5:1.3:1);P=q[3];Y=q[4];if(pq.vis){al.y=.72;D=ret?4.2:3.1;P=.60}if(pq.agua){al.set(eu.p.x,.35,eu.p.z);D=ret?7.5:6;P=.50;Y=.35}sx=ret?0:.34;sy=ret?-.46:0}
   else if(pr&&etp()==='x'||pr&&pr.rap&&pr.fim){al.set(-1.35,FL+.80,.62);D=pr.fim?ret?8:6.4:ret?13.5:11.4;if(pr.fim)al.set(-.72,FL+1.0,.42);P=pr.fim?.42:.70;Y=CY;sx=ret?0:.34;sy=ret?-.46:0}
   else if(pr&&pr.rota.length&&(lugarP()==='lua'||!den)){D=(den?12:15)*(ret?1.2:1);Y=CY;sx=ret?0:.25;sy=ret?-.40:0}
   else if(pr&&lugarP()==='lua'){al.copy(LUAC).setY(.6);D=(etp()==='w'?10.5:7.2)*(ret?1.3:1);P=.70;Y=CY;sx=ret?0:.34;sy=ret?-.46:0}
