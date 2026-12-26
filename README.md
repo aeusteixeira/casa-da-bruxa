@@ -93,6 +93,7 @@ A aba Personalizar do menu junta tudo em sete cartões. Os quatro primeiros abre
 - **Mais bichos:** até cinco morando junto, com ninho e filhotes, em Personalizar (`p31.js`).
 - **Sabá e noite fria:** o sabá é na fogueira, em noite de lua cheia ou da roda do ano; a noite fria, perto do fogo, no inverno ou na serra gelada (`p31.js`).
 - **Terra e clima (`p59.js`):** cada erva tem estação, sede, resistência ao frio e tempo próprios. A terra seca, cansa a cada colheita e volta com descanso, cinza ou adubo do cercado. O tempo muda aos poucos (sol, calor, nublado, vento, chuva, temporal, geada) e avisa na véspera por sinais. Geada queima as plantas de calor, a não ser que a horta esteja coberta de palha.
+- **Necessidade (`p61.js`):** erva colhida murcha em poucos dias (menos no verão, mais no inverno); pendurada no varal, seca e dura. A que mofa vira adubo. O fogo gasta lenha, mais no frio; apagado, o caldeirão não ferve, mas graveto sempre serve.
 - **Gestos (`p60.js`):** cada passo escolhe pela palavra a ferramenta, o gesto da personagem e o que fica no lugar. Cavar abre buraco e levanta monte, colher solta folha que vai para a bolsa, regar derrama água. Passo novo já nasce com isso; para mudar, é a tabela `VRB`.
 - **Porão e bosque:** abas próprias em Arrumar, com cor, luz e clima (`p32.js`).
 - **Fotografias:** tecla T. O álbum guarda doze, e cada uma pode virar quadro (`p32.js`).
