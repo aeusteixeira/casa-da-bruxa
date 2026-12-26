@@ -140,6 +140,18 @@ Perto do começo da trilha tem uma placa. De tempos em tempos chega um recado de
 - **A casa que não dorme:** ande com a lamparina até achar o cômodo pesado (a luz encolhe, a respiração vira vapor, o som some). Junte as pistas, chame pelo nome certo e escolha como conversar: copo, pêndulo, chama, espelho, pela boca de alguém da casa, ou **emprestando o seu corpo**, só a voz ou inteiro. Tem quem minta sobre quem é. Descubra o que prende cada um, e aí ele vai em paz, fica de guarda, ou sai à força: erva batida nas paredes, fumaça do fundo para a porta, sal nos cantos e pólvora na soleira.
 - **O velório:** cubra os espelhos, acenda as velas, pare o relógio, sirva o café, escute a família e reze até o dia nascer. Às três da manhã, alguém aparece na porta da cozinha. O que ele precisa ouvir está no que a família contou. No fim, você decide quanto cobra.
 
+- **A igreja velha:** o sino toca sozinho às três. O livro, a corda e a pedra sem nome dizem por quem.
+- **O hospital fechado:** alguém continua fazendo a ronda. Ela não larga o plantão sem passar para outra pessoa.
+- **A cachoeira:** peça licença na pedra chata. O banho leva muito mais peso que o de casa, e pede dois dias de descanso.
+- **A casa de farinha:** não é assombrada, e não tem nada para expulsar. É um lugar de memória. Fique, limpe, acenda as velas e diga os nomes.
+- **A estrada da meia-noite:** uma moça pede companhia até o portão azul.
+
+## Passar na pessoa e entregar
+
+Às vezes alguém espera de pé, perto da pedra das oferendas, carregando o que não é dele. Peça licença ao bicho (ele pode dizer não), passe da cabeça aos pés, e escolha: entregar, ou mandar embora vivo com o peso junto. Um ovo ou um boneco de pano também servem, com efeito menor e sem morte. Depois o embrulho precisa ir para o lugar certo (água, cemitério, encruzilhada ou mata: a história da pessoa diz qual), com vela e bebida. Na volta, não olhe para trás, e tome banho. A ferida não é mostrada.
+
+O jogo não diz na hora se deu certo. A notícia chega depois, ou não chega.
+
 ## Menu e bolsa
 
 O menu (P ou Esc) tem abas, como o grimório: Hoje, Bolsa, Lugares, Visual e Ajustes. A bolsa (tecla I) guarda cada erva num bolso costurado e os vidros de tintura no elástico. Tocar numa delas mostra para que serve.

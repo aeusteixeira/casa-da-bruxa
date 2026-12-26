@@ -139,5 +139,5 @@ const irL=k=>()=>{fechaQ();vaiL_n(k)};
 DEST.push(['casa','M4 11l8-7 8 7v9H4zM10 20v-5h4v5M8 12h.5M15.500 12h.5','#4a4a6a','A casa que não dorme',()=>{const c=Q.cham.casa;return c&&c.f!==4?`${caC().fam}. ${c.f>1?'Alguém espera a conversa terminar.':'Bate, arrasta e esfria. Pediram que você vá.'}`:null},irL('casa')]);
 // os recados chegam de manhã
 const RECS=[];
-DIAX.push((h,n)=>{if(n||Q.ens<8||ajud<5)return;if(Q.chX<0)Q.chX=h+1;if(h<Q.chX)return;const l=RECS.filter(r=>r.pode());if(!l.length)return;const r=l[(h+Q.csN*3)%l.length];r.f();Q.chX=h+4;setTimeout(()=>avisa(r.t()+' A placa da estrada mostra o caminho.',9),9800);salva()});
+DIAX.push((h,n)=>{if(n||Q.ens<8||ajud<5)return;if(Q.chX<0)Q.chX=h+1;if(h<Q.chX)return;const l=RECS.filter(r=>r.pode());if(!l.length)return;const r=l[(h+Q.csN*3)%l.length];r.f();Q.chX=h+4;setTimeout(()=>avisa(r.t()+(r.s?'':' A placa da estrada mostra o caminho.'),9),9800);salva()});
 RECS.push({pode:()=>(!Q.cham.casa||Q.cham.casa.f===4)&&CASOS_n.some(c=>!Q.feitos['casa_'+c.k]),f(){Q.cham.casa={i:CASOS_n.findIndex(c=>!Q.feitos['casa_'+c.k]),d:hoje_()}},t:()=>`Recado debaixo da porta: ${caC().fam.replace(/^(A|O|Os)\b/,m=>m.toLowerCase())} não dorme há semanas, e pede que você vá até a casa.`});
